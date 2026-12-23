@@ -10,7 +10,7 @@
 :root{--ink:#172d43;--muted:#5e7180;--paper:#f1f5f8;--card:#fff;--line:#d8e2eb;--pine:#174b58;--ice:#dff2f2;--amber:#fff0d4;--red:#fae5e5;--shadow:0 14px 34px rgba(25,49,73,.10);--aurora:#5c9b91;--berry:#b86f83;--gold:#d5a64d;--sky:#dcecf5}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
 a{color:#17665f;text-underline-offset:3px}a:hover{color:#0b3936}
-header{position:relative;isolation:isolate;background:linear-gradient(105deg,rgba(7,25,42,.84) 0%,rgba(13,54,67,.58) 54%,rgba(18,70,69,.30) 100%),url('images/hero-yllas.svg') center 48%/cover;color:#fff;padding:82px 22px 68px;min-height:390px}
+header{position:relative;isolation:isolate;background:linear-gradient(105deg,rgba(7,25,42,.84) 0%,rgba(13,54,67,.58) 54%,rgba(18,70,69,.30) 100%),url('https://upload.wikimedia.org/wikipedia/commons/1/11/Yll%C3%A4s_fjeld_-_panoramio.jpg') center 48%/cover;color:#fff;padding:82px 22px 68px;min-height:390px}
 .wrap{max-width:1120px;margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;font-weight:700;color:#c5e7dc}
 h1{font-size:clamp(2.2rem,6vw,4.4rem);line-height:1.04;margin:.5rem 0 1rem;max-width:760px}header p{max-width:700px;color:#e3efec;font-size:1.08rem}
 .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.pill{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px;font-size:.88rem}
@@ -80,9 +80,9 @@ nav a{color:#264c5c}
 <header><div class="wrap"><div class="eyebrow">Asmeninis kelionės gidas · Suomijos Laplandija</div><h1>Ylläs<br>Laplandija</h1><p>Savarankiški sniegbačių žygiai, nuomos punktai, maršrutų idėjos ir praktinė informacija. Prioritetas – gamta, laisvė ir protingas biudžetas.</p><div class="meta"><span class="pill">🏡 Ylläsmaisema 2</span><span class="pill">📍 Juolukkakuja 14, Ylläsjärvi</span><span class="pill">🥾 5–10 km žygiai</span><span class="pill">🚫 Be organizuotų mokamų ekskursijų</span></div></div></header>
 
 <div class="visual-strip" aria-label="Laplandijos žiemos vaizdai">
- <div class="visual-tile"><img src="images/forest-winter.svg" alt="Apsnigtas Laplandijos miškas"><span>Žiemos miškai</span></div>
- <div class="visual-tile"><img src="images/mountain-view.svg" alt="Kalnų ir ežero panorama"><span>Kalnų panoramos</span></div>
- <div class="visual-tile"><img src="images/pine-forest.svg" alt="Spygliuočių miškas"><span>Miško takai</span></div>
+ <div class="visual-tile"><img src="https://images.unsplash.com/photo-1674572272094-27fb63316e6b?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=75&w=1800" alt="Žiemos peizažas Suomijos Laplandijoje, Urho Kekkonen nacionalinis parkas"><span>Žiemos miškai</span></div>
+ <div class="visual-tile"><img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Yll%C3%A4stunturi_20100308_02.jpg" alt="Yllästunturi žiemos šlaitai, Ylläs"><span>Kalnų panoramos</span></div>
+ <div class="visual-tile"><img src="https://upload.wikimedia.org/wikipedia/commons/1/11/Yll%C3%A4s_fjeld_-_panoramio.jpg" alt="Ylläs fell panorama žiemą"><span>Ylläs žiemos peizažas</span></div>
 </div>
 
 <nav><div class="wrap"><a href="#namai">Apgyvendinimas</a><a href="#zemelapis">Žemėlapis</a><a href="#nuoma">Nuoma</a><a href="#marsrutai">Maršrutai</a><a href="#gpx">GPX / navigacija</a><a href="#sauga">Pasiruošimas</a><a href="#patikimumas">Patikimumas</a></div></nav>
@@ -103,35 +103,25 @@ nav a{color:#264c5c}
 </section>
 
 
-<section class="section" id="nuoma"><h2>Sniegbačių nuomos punktai</h2><p class="lead">Pirmiausia tikriname Ylläsjärvi pusę, kad nereikėtų važiuoti į kitą kalno pusę. V7 versijoje naudojamos vietinės iliustracijos; jos nėra autentiškos nuomos punktų nuotraukos.</p>
+<section class="section" id="nuoma"><h2>Sniegbačių nuomos punktai</h2><p class="lead">Pirmiausia tikriname Ylläsjärvi pusę, kad nereikėtų važiuoti į kitą kalno pusę. Nuomos punktų kortelėse nerodome svetimų parduotuvių nuotraukų kaip autentiškų – pateikiame patikrintus adresus ir nuomos nuorodas.</p>
 <div class="grid">
 <article class="card rental-card">
-<img class="rental-photo" src="images/north-wind.svg" alt="North Wind Lapland bazė Ylläsjärvi" loading="lazy">
-<span class="status verified">Oficialus kainoraštis patikrintas</span><h3>North Wind Lapland</h3><p class="small">Tirroniemenkuja 2, 95980 Ylläsjärvi</p><div class="price">25 € / 1 diena</div><p>2 d. – 35 € · 3 d. – 45 € · 4 d. – 55 € · 5 d. – 65 € · 6 d. – 75 € · 7 d. – 85 € · 8 d. – 95 €</p><p class="small">Lazdos įskaičiuotos. Atsiėmimas ir grąžinimas 9:00–18:00. Nuoma skaičiuojama kalendorinėmis dienomis.</p><div class="actions"><a class="btn" target="_blank" rel="noopener" href="https://northwindlapland.com/snowshoe-rental/">Kainos ir rezervacija</a><a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tirroniemenkuja+2%2C+95980+Yllasjarvi">Žemėlapis</a></div><p class="photo-credit">Vietos iliustracija – ne autentiška nuotrauka.</p>
-</article>
+<span class="status verified">Oficialus kainoraštis patikrintas</span><h3>North Wind Lapland</h3><p class="small">Tirroniemenkuja 2, 95980 Ylläsjärvi</p><div class="price">25 € / 1 diena</div><p>2 d. – 35 € · 3 d. – 45 € · 4 d. – 55 € · 5 d. – 65 € · 6 d. – 75 € · 7 d. – 85 € · 8 d. – 95 €</p><p class="small">Lazdos įskaičiuotos. Atsiėmimas ir grąžinimas 9:00–18:00. Nuoma skaičiuojama kalendorinėmis dienomis.</p><div class="actions"><a class="btn" target="_blank" rel="noopener" href="https://northwindlapland.com/snowshoe-rental/">Kainos ir rezervacija</a><a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tirroniemenkuja+2%2C+95980+Yllasjarvi">Žemėlapis</a></div></article>
 <article class="card rental-card">
-<img class="rental-photo" src="images/hill-rent.svg" alt="HILL Ski Rent įrangos nuomos zona" loading="lazy">
-<span class="status verified">Oficialus kurorto puslapis</span><h3>HILL Ski Rent</h3><p class="small">Taiga pastatas, Iso-Ylläksentie 44 / Vaeltajantie 2, Ylläsjärvi</p><div class="price">25 € / 1 diena</div><p>3 val. – 19 € · 2 d. – 30 € · 3 d. – 40 € · 4 d. – 51 € · 5 d. – 60 € · 6 d. – 69 € · 7 d. – 74 €</p><p class="small">Nuomoja sniegbačius. Prieš vykstant patikrinti tikslią atsiėmimo vietą ir inventoriaus likutį.</p><div class="actions"><a class="btn" target="_blank" rel="noopener" href="https://ski.yllas.fi/en/equipment-rental/yllasjarvi/">Oficiali informacija ir kainos</a><a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Vaeltajantie+2+Yllasjarvi">Žemėlapis</a></div><p class="photo-credit">Nuomos punkto iliustracija – ne autentiška nuotrauka.</p>
-</article>
+<span class="status verified">Oficialus kurorto puslapis</span><h3>HILL Ski Rent</h3><p class="small">Taiga pastatas, Iso-Ylläksentie 44 / Vaeltajantie 2, Ylläsjärvi</p><div class="price">25 € / 1 diena</div><p>3 val. – 19 € · 2 d. – 30 € · 3 d. – 40 € · 4 d. – 51 € · 5 d. – 60 € · 6 d. – 69 € · 7 d. – 74 €</p><p class="small">Nuomoja sniegbačius. Prieš vykstant patikrinti tikslią atsiėmimo vietą ir inventoriaus likutį.</p><div class="actions"><a class="btn" target="_blank" rel="noopener" href="https://ski.yllas.fi/en/equipment-rental/yllasjarvi/">Oficiali informacija ir kainos</a><a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Vaeltajantie+2+Yllasjarvi">Žemėlapis</a></div></article>
 <article class="card rental-card">
-<img class="rental-photo" src="images/tunturiflow.svg" alt="TunturiFlow nuomos punktas Ylläsjärvi" loading="lazy">
-<span class="status estimate">Kainą reikia patvirtinti</span><h3>TunturiFlow</h3><p class="small">Tirroniementie 2B, Ylläsjärvi</p><p>Vietinis nuomos punktas su lauko įranga. Verta pasiteirauti dėl sniegbačių ir slystančių sniegbačių (liukulumikengät) dydžių bei nuomos sąlygų.</p><p class="small">Viešai patikimos sniegbačių kainos šiame puslapyje nepatvirtintos.</p><div class="actions"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tirroniementie+2B+Yllasjarvi">Žemėlapis</a><a class="btn secondary" target="_blank" rel="noopener" href="https://yllas.fi/en/shop/tunturiflow-shop/">Informacija</a></div><p class="photo-credit">Vietos iliustracija – ne autentiška nuotrauka.</p>
-</article>
+<span class="status estimate">Kainą reikia patvirtinti</span><h3>TunturiFlow</h3><p class="small">Tirroniementie 2B, Ylläsjärvi</p><p>Vietinis nuomos punktas su lauko įranga. Verta pasiteirauti dėl sniegbačių ir slystančių sniegbačių (liukulumikengät) dydžių bei nuomos sąlygų.</p><p class="small">Viešai patikimos sniegbačių kainos šiame puslapyje nepatvirtintos.</p><div class="actions"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tirroniementie+2B+Yllasjarvi">Žemėlapis</a><a class="btn secondary" target="_blank" rel="noopener" href="https://yllas.fi/en/shop/tunturiflow-shop/">Informacija</a></div></article>
 <article class="card rental-card">
-<img class="rental-photo" src="images/sisu-outdoor.svg" alt="Sisu Outdoor sniegbačių ir slidžių nuomos ekspozicija" loading="lazy">
-<span class="status verified">Įrangos tipai patvirtinti</span><h3>Sisu Outdoor</h3><p class="small">Sivulantie 1, Äkäslompolo</p><p>TSL sniegbačiai S, M ir L dydžių, taip pat modelis mažiems vaikams. Komplekte reguliuojamos lazdos.</p><p class="small">Viešai nurodytos nuomos kainos nerastos – pasitikslinti tiesiogiai.</p><div class="actions"><a class="btn" target="_blank" rel="noopener" href="https://yllas.fi/en/rental_service/snowshoe-rental-sisu-outdoor/">Nuomos informacija</a><a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sivulantie+1+Akaslompolo">Žemėlapis</a></div><p class="photo-credit">Įrangos iliustracija – ne autentiška nuotrauka.</p>
-</article>
+<span class="status verified">Įrangos tipai patvirtinti</span><h3>Sisu Outdoor</h3><p class="small">Sivulantie 1, Äkäslompolo</p><p>TSL sniegbačiai S, M ir L dydžių, taip pat modelis mažiems vaikams. Komplekte reguliuojamos lazdos.</p><p class="small">Viešai nurodytos nuomos kainos nerastos – pasitikslinti tiesiogiai.</p><div class="actions"><a class="btn" target="_blank" rel="noopener" href="https://yllas.fi/en/rental_service/snowshoe-rental-sisu-outdoor/">Nuomos informacija</a><a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sivulantie+1+Akaslompolo">Žemėlapis</a></div></article>
 <article class="card rental-card">
-<img class="rental-photo" src="images/snowshoe-gear.svg" alt="Sniegbačių ir liukusniegių įrangos iliustracija" loading="lazy">
-<span class="status verified">Nuomos punktas patvirtintas</span><h3>Sport Corner Ylläs</h3><p class="small">Tunturintie 16, Äkäslompolo</p><p>Nuomoja MSR sniegbačius, OAC slystančius sniegbačius, vaikų modelius ir lazdas. Išankstinė rezervacija internetu suteikia 10 % nuolaidą pagal jų puslapį.</p><p class="small">Kainą ir įrangos likutį tikrinti rezervavimo sistemoje.</p><div class="actions"><a class="btn" target="_blank" rel="noopener" href="https://yllas.fi/en/rental_service/snowshoe-sliding-snowshoe-rental-sport-corner-yllas/">Informacija ir rezervacija</a><a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tunturintie+16+Akaslompolo">Žemėlapis</a></div><p class="photo-credit">Šio punkto autentiškos parduotuvės nuotraukos nepavyko patikimai rasti, todėl vietoje jos pateikta aiškiai pažymėta įrangos iliustracija.</p>
-</article>
+<span class="status verified">Nuomos punktas patvirtintas</span><h3>Sport Corner Ylläs</h3><p class="small">Tunturintie 16, Äkäslompolo</p><p>Nuomoja MSR sniegbačius, OAC slystančius sniegbačius, vaikų modelius ir lazdas. Išankstinė rezervacija internetu suteikia 10 % nuolaidą pagal jų puslapį.</p><p class="small">Kainą ir įrangos likutį tikrinti rezervavimo sistemoje.</p><div class="actions"><a class="btn" target="_blank" rel="noopener" href="https://yllas.fi/en/rental_service/snowshoe-sliding-snowshoe-rental-sport-corner-yllas/">Informacija ir rezervacija</a><a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tunturintie+16+Akaslompolo">Žemėlapis</a></div></article>
 </div></section>
 
 <section class="section" id="marsrutai">
  <h2>Žygių kortelės</h2>
- <p class="lead">Atrinkome realius maršrutus ir aiškiai atskyrėme žiemos sniegbačių takus nuo vasaros pėsčiųjų bei žiemos dviračių trasų. Kiekvienoje kortelėje yra vietinė kraštovaizdžio iliustracija, vieta žemėlapyje, duomenys ir GPX šaltinis.</p>
+ <p class="lead">Atrinkome realius maršrutus ir aiškiai atskyrėme žiemos sniegbačių takus nuo vasaros pėsčiųjų bei žiemos dviračių trasų. Kiekvienoje kortelėje pateikiama vietovės fotografija, vieta žemėlapyje, duomenys ir GPX šaltinis.</p>
  <article class="card" style="padding:0;overflow:hidden;margin-bottom:18px">
-  <img src="images/kuertunturi.svg" alt="Sniegbačių žygeivis apsnigtame Kuertunturi kraštovaizdyje, Visit Ylläs nuotrauka" style="width:100%;height:280px;object-fit:cover;display:block">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/1/11/Yll%C3%A4s_fjeld_-_panoramio.jpg" alt="Ylläs tunturi žiemos panorama" style="width:100%;height:280px;object-fit:cover;display:block"><p class="small" style="padding:0 22px">Ylläs regiono panorama; tai ne konkretaus Kuertunturi tako kadras.</p>
   <div style="padding:22px">
    <span class="status verified">Patvirtintas sniegbačių maršrutas</span>
    <h3 style="font-size:1.45rem;margin:6px 0">1. Kuertunturi lumikenkäilyreitti</h3>
@@ -153,7 +143,7 @@ nav a{color:#264c5c}
  </article>
  <div class="grid">
   <article class="card trail">
-   <img class="trail-photo" src="images/mountain-view.svg" alt="Kalnų panorama žiemą" loading="lazy">
+   <img class="trail-photo" src="https://upload.wikimedia.org/wikipedia/commons/9/91/Yll%C3%A4stunturi_20100308_02.jpg" alt="Yllästunturi žiemos šlaitai" loading="lazy">
    <span class="status estimate">Vasaros pėsčiųjų trasa – ne žiemos sniegbačių GPX</span>
    <h3>2. Tuomikuru Loop</h3><div class="distance">5,9 km · +170 m</div>
    <p>Miško šlaitai, Tuomikuru kota, tarpeklis ir Kahvikeidas. Metsähallitus prižiūrimas vasaros pėsčiųjų maršrutas, apie 2 val. be sustojimų.</p>
@@ -161,7 +151,7 @@ nav a{color:#264c5c}
    <div class="actions"><a class="btn" target="_blank" rel="noopener" href="https://www.huts.fi/finland/lapland/kolari/routes/hiking-trails/tuomikurun-kierros">Maršrutas ir GPX</a><a class="btn secondary" target="_blank" rel="noopener" href="https://map.yllas.fi/">Žiemos žemėlapis</a></div>
   </article>
   <article class="card trail">
-   <img class="trail-photo" src="images/pine-forest.svg" alt="Apsnigtas spygliuočių miškas" loading="lazy">
+   <img class="trail-photo" src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Yll%C3%A4stunturi_20100308.jpg" alt="Yllästunturi žiemos kalno šlaitai" loading="lazy">
    <span class="status check">Žiemos dviračių trasa – ne sniegbačių rekomendacija</span>
    <h3>3. Tuomikurun talvireitti</h3><div class="distance">6 km · labai sudėtinga</div>
    <p>Pallas-Ylläs Outdoors aprašo žiemos dviračių maršrutą su stačiais pakilimais ir nusileidimais, keturiais slidinėjimo trasų kirtimais ir galimais užpustytais ruožais.</p>
@@ -185,7 +175,7 @@ nav a{color:#264c5c}
 
 <section class="section" id="patikimumas"><h2>Informacijos patikimumas</h2><div class="grid"><div class="card"><span class="status verified">Patikrinta</span><p>Oficialiame nuomotojo / kurorto puslapyje patvirtintas adresas, paslauga arba kaina. Tai negarantuoja laisvo inventoriaus konkrečią dieną.</p></div><div class="card"><span class="status estimate">Preliminaru</span><p>Atstumo įvertis, trukmė arba vasaros maršruto duomenys, kurių negalima automatiškai perkelti į žiemos sąlygas.</p></div><div class="card"><span class="status check">Būtina patikrinti</span><p>Žiemos trasos atidarymas, sniego sąlygos, takų apribojimai ir nuomos inventoriaus likutis.</p></div></div><p class="small" style="margin-top:14px">Puslapio maršrutų šaltiniai peržiūrėti 2026-12-23. Pagrindiniai šaltiniai: <a href="https://yllas.fi/en/info/weather/" target="_blank" rel="noopener">Ylläs sąlygos</a>, <a href="https://map.yllas.fi/" target="_blank" rel="noopener">Ylläs skaitmeninis žemėlapis</a>, <a href="https://northwindlapland.com/snowshoe-rental/" target="_blank" rel="noopener">North Wind nuoma</a>, <a href="https://ski.yllas.fi/en/equipment-rental/yllasjarvi/" target="_blank" rel="noopener">HILL nuoma</a>, <a href="https://yllas.fi/en/one-of-yllas-most-scenic-snowshoe-trails-the-path-to-kuertunturi/" target="_blank" rel="noopener">Kuertunturi sniegbačių takas</a>.</p></section>
 </main>
-<footer><div class="wrap"><strong>YLLÄS LAPLANDIJA</strong><p>Asmeninis kelionės gidas · Savarankiški žygiai · Suomija</p><p>V7 versijoje naudojamos vietinės SVG iliustracijos. Jos nėra autentiškos vietovių ar nuomos punktų nuotraukos.</p><p>Prieš išvykstant tikrinkite oficialias sąlygas ir vietos rekomendacijas.</p></div></footer>
+<footer><div class="wrap"><strong>YLLÄS LAPLANDIJA</strong><p>Asmeninis kelionės gidas · Savarankiški žygiai · Suomija</p><p>Nuotraukos: Ylläs fjeld – dr.eros, CC BY 3.0; Yllästunturi šlaitai – Estormiz, CC0 1.0; Laplandijos kaamos peizažas – Harri P, Unsplash License. Nuotraukos įkeliamos tiesiogiai iš Wikimedia Commons ir Unsplash, todėl reikalingas interneto ryšys.</p><p>Prieš išvykstant tikrinkite oficialias sąlygas ir vietos rekomendacijas.</p></div></footer>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script>
 const map = L.map('map').setView([67.58,24.20],11);
